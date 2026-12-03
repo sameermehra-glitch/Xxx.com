@@ -1,6 +1,6 @@
 import streamlit as st
 import os
-from gTTS import gTTS
+from gtts import gTTS
 
 # Page Configuration
 st.set_page_config(
